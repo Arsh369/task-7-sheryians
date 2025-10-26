@@ -1,0 +1,89 @@
+@import url('https://fonts.cdnfonts.com/css/gilroy-bold');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Gilroy-Regular', sans-serif;
+}
+
+html, body {
+  height: 100%;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: black;
+}
+
+main{
+    height: 100%;
+    width: 60%;
+    display: grid;
+    grid-gap: 10px;
+    padding: 10px;
+    background-color: white;
+    border-radius: 10px;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(3, 1fr);
+    grid-template-areas: 
+    "img1 img1 img2"
+    "img3 img5 img2"
+    "img3 img4 img4";
+    
+}
+
+#img1{
+    background-color: red;
+    grid-area: img1;
+    border-radius: 10px;
+    background-image: url(https://i.pinimg.com/736x/03/52/0d/03520d9fc024e2d6f5e1fba711236ce8.jpg);
+    background-size: cover;
+    background-position: top;
+    background-repeat: no-repeat;
+    border: 1px solid rgb(211, 208, 208);
+}
+
+#img2{
+    background-color: green;
+    grid-area: img2;
+    border-radius: 10px;
+    background-image: url(https://i.pinimg.com/736x/16/54/ec/1654ec29c3c952b69b05e6ac22c58577.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    border: 1px solid rgb(211, 208, 208);
+}
+
+#img3{
+    background-color: blue;
+    grid-area: img3;
+    border-radius: 10px;
+    background-image: url(https://i.pinimg.com/736x/3f/06/df/3f06df3de78f8d29878edf983bb2f952.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    border: 1px solid rgb(211, 208, 208);
+}
+
+#img4{
+    background-color: yellow;
+    grid-area: img4;
+    border-radius: 10px;
+    background-image: url(https://i.pinimg.com/736x/ab/dd/0f/abdd0f244619664a0ec84c2c522ab0da.jpg);
+    background-size: cover;
+    background-position: bottom;
+    background-repeat: no-repeat;
+    border: 1px solid rgb(211, 208, 208);
+}
+
+#img5{
+    background-color: black;
+    grid-area: img5;
+    border-radius: 10px;
+    background-image: url(https://i.pinimg.com/736x/aa/19/65/aa1965aab470a8dadae0259dd695f44e.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    border: 1px solid rgb(211, 208, 208);
+}
